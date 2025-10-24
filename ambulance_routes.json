@@ -1,0 +1,24 @@
+[
+  {
+    "ambulance_index": 1,
+    "ambulance_location": "POINT (72.8164 18.906)",
+    "nearest_hospital": "Hospital B",
+    "distance": 99.47907142170523,
+    "travel_time": 7.162493142362776,
+    "path": [
+      "245653028",
+      "459529385",
+      "245653033"
+    ]
+  },
+  {
+    "ambulance_index": 2,
+    "ambulance_location": "POINT (72.82 18.91)",
+    "nearest_hospital": "Hospital C",
+    "distance": 0,
+    "travel_time": 0,
+    "path": [
+      "1278569797"
+    ]
+  }
+]

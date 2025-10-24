@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_2817c5586cc1f751e6b097f642b6977b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_2817c5586cc1f751e6b097f642b6977b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_2817c5586cc1f751e6b097f642b6977b = L.map(
+                "map_2817c5586cc1f751e6b097f642b6977b",
+                {
+                    center: [18.906, 72.8164],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c51d9aaae7f40b192db4be5757b19a40 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c51d9aaae7f40b192db4be5757b19a40.addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            var marker_11ad4dc4300db27be94485d2cacdada3 = L.marker(
+                [18.905, 72.815],
+                {
+}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            var icon_b9d2a5fdf3218f9301125db03ce4f285 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_95c5795e752325c5f7b0645c2e5f3fd9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f26bb3f2fe7a7a2f560071fea3e8b2ef = $(`<div id="html_f26bb3f2fe7a7a2f560071fea3e8b2ef" style="width: 100.0%; height: 100.0%;">Hospital A</div>`)[0];
+                popup_95c5795e752325c5f7b0645c2e5f3fd9.setContent(html_f26bb3f2fe7a7a2f560071fea3e8b2ef);
+            
+        
+
+        marker_11ad4dc4300db27be94485d2cacdada3.bindPopup(popup_95c5795e752325c5f7b0645c2e5f3fd9)
+        ;
+
+        
+    
+    
+                marker_11ad4dc4300db27be94485d2cacdada3.setIcon(icon_b9d2a5fdf3218f9301125db03ce4f285);
+            
+    
+            var marker_5ea14eae4d71b892d5d42a44698114c3 = L.marker(
+                [18.907, 72.818],
+                {
+}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            var icon_25fa3633971d86de520d572c57501965 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b59d680cb24f27712e8bb45ea641881 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_141e4b19dcaa21059754953ab9fe9430 = $(`<div id="html_141e4b19dcaa21059754953ab9fe9430" style="width: 100.0%; height: 100.0%;">Hospital B</div>`)[0];
+                popup_8b59d680cb24f27712e8bb45ea641881.setContent(html_141e4b19dcaa21059754953ab9fe9430);
+            
+        
+
+        marker_5ea14eae4d71b892d5d42a44698114c3.bindPopup(popup_8b59d680cb24f27712e8bb45ea641881)
+        ;
+
+        
+    
+    
+                marker_5ea14eae4d71b892d5d42a44698114c3.setIcon(icon_25fa3633971d86de520d572c57501965);
+            
+    
+            var marker_d2f0466c5f3085f6362bec1db35b5fd1 = L.marker(
+                [18.91, 72.82],
+                {
+}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            var icon_4599200c2a785db70009a274f126b6ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c7506a4c61c67926da3e13af6a04810f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d7cb3430b930644f41b50b8efc7fa5f7 = $(`<div id="html_d7cb3430b930644f41b50b8efc7fa5f7" style="width: 100.0%; height: 100.0%;">Hospital C</div>`)[0];
+                popup_c7506a4c61c67926da3e13af6a04810f.setContent(html_d7cb3430b930644f41b50b8efc7fa5f7);
+            
+        
+
+        marker_d2f0466c5f3085f6362bec1db35b5fd1.bindPopup(popup_c7506a4c61c67926da3e13af6a04810f)
+        ;
+
+        
+    
+    
+                marker_d2f0466c5f3085f6362bec1db35b5fd1.setIcon(icon_4599200c2a785db70009a274f126b6ab);
+            
+    
+            var marker_a74e84fdf3e1350343e6386e7439a58b = L.marker(
+                [18.912, 72.822],
+                {
+}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            var icon_357d7917799808d31b160bb7abc45569 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5d8ffc9c6fa0afc69c8f67e09275c058 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_463b5ef4434cf7d9776066ac0b3802d4 = $(`<div id="html_463b5ef4434cf7d9776066ac0b3802d4" style="width: 100.0%; height: 100.0%;">Hospital D</div>`)[0];
+                popup_5d8ffc9c6fa0afc69c8f67e09275c058.setContent(html_463b5ef4434cf7d9776066ac0b3802d4);
+            
+        
+
+        marker_a74e84fdf3e1350343e6386e7439a58b.bindPopup(popup_5d8ffc9c6fa0afc69c8f67e09275c058)
+        ;
+
+        
+    
+    
+                marker_a74e84fdf3e1350343e6386e7439a58b.setIcon(icon_357d7917799808d31b160bb7abc45569);
+            
+    
+            var marker_f9fe01fc0bde1a3a4f84d3000fe0c5d6 = L.marker(
+                [18.915, 72.825],
+                {
+}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            var icon_8030d80921e0921c5c01cf3c19ccf93d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_82d22a37b7360d23af8c2c05157e3d61 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad14830b8f948b235b99c8ace9c44208 = $(`<div id="html_ad14830b8f948b235b99c8ace9c44208" style="width: 100.0%; height: 100.0%;">Hospital E</div>`)[0];
+                popup_82d22a37b7360d23af8c2c05157e3d61.setContent(html_ad14830b8f948b235b99c8ace9c44208);
+            
+        
+
+        marker_f9fe01fc0bde1a3a4f84d3000fe0c5d6.bindPopup(popup_82d22a37b7360d23af8c2c05157e3d61)
+        ;
+
+        
+    
+    
+                marker_f9fe01fc0bde1a3a4f84d3000fe0c5d6.setIcon(icon_8030d80921e0921c5c01cf3c19ccf93d);
+            
+    
+            var marker_cccd11508f0cf77f7a2293f89430e716 = L.marker(
+                [18.917, 72.828],
+                {
+}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            var icon_89bc2299d5206397ba9803985e7a609c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_96fe4377a484c3d52ce4b8d99f1dbf5c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_90549f8566be951c3d75b1d5dcc81870 = $(`<div id="html_90549f8566be951c3d75b1d5dcc81870" style="width: 100.0%; height: 100.0%;">Hospital F</div>`)[0];
+                popup_96fe4377a484c3d52ce4b8d99f1dbf5c.setContent(html_90549f8566be951c3d75b1d5dcc81870);
+            
+        
+
+        marker_cccd11508f0cf77f7a2293f89430e716.bindPopup(popup_96fe4377a484c3d52ce4b8d99f1dbf5c)
+        ;
+
+        
+    
+    
+                marker_cccd11508f0cf77f7a2293f89430e716.setIcon(icon_89bc2299d5206397ba9803985e7a609c);
+            
+    
+            var marker_6ba29fe2372a881dfbb523b252a0fd72 = L.marker(
+                [18.906, 72.8164],
+                {
+}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            var icon_737adccf14e6d6277bd38a5f2ab5dd6c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "ambulance",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4fcdbea23409d0a1cd53f077c95dabe6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4345283f1560b6d6b281b97a1f02459 = $(`<div id="html_a4345283f1560b6d6b281b97a1f02459" style="width: 100.0%; height: 100.0%;">Ambulance 1<br>Nearest Hospital: Hospital B<br>Distance: 99.48 meters<br>Estimated Travel Time: 0.12 minutes</div>`)[0];
+                popup_4fcdbea23409d0a1cd53f077c95dabe6.setContent(html_a4345283f1560b6d6b281b97a1f02459);
+            
+        
+
+        marker_6ba29fe2372a881dfbb523b252a0fd72.bindPopup(popup_4fcdbea23409d0a1cd53f077c95dabe6)
+        ;
+
+        
+    
+    
+                marker_6ba29fe2372a881dfbb523b252a0fd72.setIcon(icon_737adccf14e6d6277bd38a5f2ab5dd6c);
+            
+    
+            var marker_72d54fd349b3b0dd55b139a78ecfdb4b = L.marker(
+                [18.906, 72.8164],
+                {
+}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            var icon_5d129c9a0af1190b13f5bb036dc3850d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_193e483f2917559dae1441117fd69a21 = L.popup({
+  "maxWidth": 300,
+  "autoClose": false,
+});
+
+        
+            
+                var html_6ac48057cf526030092b45ccfbb5e8f7 = $(`<div id="html_6ac48057cf526030092b45ccfbb5e8f7" style="width: 100.0%; height: 100.0%;">Ambulance 1<br>Nearest Hospital: Hospital B<br>Distance: 99.48 meters<br>Estimated Travel Time: 0.12 minutes</div>`)[0];
+                popup_193e483f2917559dae1441117fd69a21.setContent(html_6ac48057cf526030092b45ccfbb5e8f7);
+            
+        
+
+        marker_72d54fd349b3b0dd55b139a78ecfdb4b.bindPopup(popup_193e483f2917559dae1441117fd69a21)
+        .openPopup();
+
+        
+    
+    
+                marker_72d54fd349b3b0dd55b139a78ecfdb4b.setIcon(icon_5d129c9a0af1190b13f5bb036dc3850d);
+            
+    
+            var poly_line_504f59f1a33f3eb4d3401d15a2f590ec = L.polyline(
+                [[18.9060052, 72.8163986], [18.9060375, 72.8164274], [18.9068234, 72.816752]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            poly_line_504f59f1a33f3eb4d3401d15a2f590ec.bindTooltip(
+                `<div>
+                     Ambulance 1<br>Nearest Hospital: Hospital B<br>Distance: 99.48 meters<br>Estimated Travel Time: 0.12 minutes
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d3fce40d8450029ad7b7fe3b79f4ab0b = L.marker(
+                [18.91, 72.82],
+                {
+}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            var icon_5b005b7b140709a22032e73cdbdd856c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "ambulance",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4ecd92e414d1e49a8ea5e5e54181e111 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_87ec2d4af22750feca42345d72cc40f5 = $(`<div id="html_87ec2d4af22750feca42345d72cc40f5" style="width: 100.0%; height: 100.0%;">Ambulance 2<br>Nearest Hospital: Hospital C<br>Distance: 0.00 meters<br>Estimated Travel Time: 0.00 minutes</div>`)[0];
+                popup_4ecd92e414d1e49a8ea5e5e54181e111.setContent(html_87ec2d4af22750feca42345d72cc40f5);
+            
+        
+
+        marker_d3fce40d8450029ad7b7fe3b79f4ab0b.bindPopup(popup_4ecd92e414d1e49a8ea5e5e54181e111)
+        ;
+
+        
+    
+    
+                marker_d3fce40d8450029ad7b7fe3b79f4ab0b.setIcon(icon_5b005b7b140709a22032e73cdbdd856c);
+            
+    
+            var marker_cb70358ea9022661780c936ab9c41f71 = L.marker(
+                [18.91, 72.82],
+                {
+}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            var icon_ca18f26f9dd3cb5b8a970c749d2456d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_89e7b26f91dbfe789f8cf8a6c15edf0b = L.popup({
+  "maxWidth": 300,
+  "autoClose": false,
+});
+
+        
+            
+                var html_f1e05f18375ccd0db213709acd47c8b2 = $(`<div id="html_f1e05f18375ccd0db213709acd47c8b2" style="width: 100.0%; height: 100.0%;">Ambulance 2<br>Nearest Hospital: Hospital C<br>Distance: 0.00 meters<br>Estimated Travel Time: 0.00 minutes</div>`)[0];
+                popup_89e7b26f91dbfe789f8cf8a6c15edf0b.setContent(html_f1e05f18375ccd0db213709acd47c8b2);
+            
+        
+
+        marker_cb70358ea9022661780c936ab9c41f71.bindPopup(popup_89e7b26f91dbfe789f8cf8a6c15edf0b)
+        .openPopup();
+
+        
+    
+    
+                marker_cb70358ea9022661780c936ab9c41f71.setIcon(icon_ca18f26f9dd3cb5b8a970c749d2456d2);
+            
+    
+            var poly_line_80c9848d75dbd1180caf583b8e3e1dc9 = L.polyline(
+                [[18.9103889, 72.8201442]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_2817c5586cc1f751e6b097f642b6977b);
+        
+    
+            poly_line_80c9848d75dbd1180caf583b8e3e1dc9.bindTooltip(
+                `<div>
+                     Ambulance 2<br>Nearest Hospital: Hospital C<br>Distance: 0.00 meters<br>Estimated Travel Time: 0.00 minutes
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
